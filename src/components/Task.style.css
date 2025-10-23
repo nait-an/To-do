@@ -1,0 +1,63 @@
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.task:hover {
+  background: #f3f4f6;
+}
+
+.task-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.task-actions button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px 6px;
+  border-radius: 4px;
+  transition: 0.2s;
+}
+
+.complete-btn {
+  color: green;
+}
+
+.complete-btn:hover {
+  background: #d1fae5;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+  opacity: 0.7;
+}
+
+.delete-btn {
+  color: red;
+}
+
+.delete-btn:hover {
+  background: #fee2e2;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .todo-input {
+    flex-direction: column;
+  }
+  .todo-input button {
+    width: 100%;
+  }
+}
